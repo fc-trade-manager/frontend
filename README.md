@@ -44,9 +44,9 @@ React 19 + TypeScript + Vite client for the [FC Trade Manager API](https://githu
 
 ## Screenshots
 
-![Dashboard](public/docs/img/dashboard.png)
-![Watchlist](public/docs/img/watchlist.png)
-![Market](public/docs/img/market.png)
+![Dashboard](docs/img/dashboard.png)
+![Watchlist](docs/img/watchlist.png)
+![Market](docs/img/market.png)
 
 ## Stack
 

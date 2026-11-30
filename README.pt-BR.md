@@ -44,9 +44,9 @@ Cliente em React 19 + TypeScript + Vite para a [API do FC Trade Manager](https:/
 
 ## Capturas de tela
 
-![Dashboard](public/docs/img/dashboard.png)
-![Watchlist](public/docs/img/watchlist.png)
-![Market](public/docs/img/market.png)
+![Dashboard](docs/img/dashboard.png)
+![Watchlist](docs/img/watchlist.png)
+![Market](docs/img/market.png)
 
 ## Stack
 
