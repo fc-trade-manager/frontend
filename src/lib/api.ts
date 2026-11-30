@@ -168,8 +168,8 @@ export const api = {
       method: 'POST',
       body: { cardId, targetBuyPrice, targetSellPrice },
     }),
-  updateWatchlist: (id: string, buyTarget: number, sellTarget: number) =>
-    request<WatchlistItem>(`/api/watchlist/${id}`, { method: 'PUT', body: { buyTarget, sellTarget } }),
+  updateWatchlist: (id: string, targetBuyPrice: number, targetSellPrice: number) =>
+    request<WatchlistItem>(`/api/watchlist/${id}`, { method: 'PUT', body: { targetBuyPrice, targetSellPrice } }),
   removeFromWatchlist: (id: string) => request<void>(`/api/watchlist/${id}`, { method: 'DELETE' }),
 
   // alerts

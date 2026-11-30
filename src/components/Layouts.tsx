@@ -47,7 +47,6 @@ function AccountMenu() {
 
   if (!session || !session.user) return null
   const name = session.user.displayName || session.user.username || 'User'
-  console.log("Dados do usuário na sessão:", session.user);
   return (
     <div className="account" ref={ref}>
       <button type="button" className="account__btn" data-testid="account-menu-button" onClick={() => setOpen((o) => !o)} aria-expanded={open}>
