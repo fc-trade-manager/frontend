@@ -741,40 +741,290 @@
   min-height: 100%;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-  padding: 32px 16px;
+  background: var(--bg);
 }
-.auth__card {
-  width: 100%;
-  max-width: 420px;
-  padding: 32px;
+.auth__nav {
+  height: 88px;
+  padding: 0 56px;
   display: flex;
-  flex-direction: column;
-  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
 }
-.auth__card .form {
-  margin-top: 16px;
+.auth__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
 }
-.auth__card .logo {
-  height: 150px;
-  width: auto;
+.auth__brand:hover {
+  text-decoration: none;
+}
+.auth__brand-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #000;
+  overflow: hidden;
+  flex: none;
+}
+.auth__brand-mark img {
+  width: 100%;
+  height: 100%;
   object-fit: contain;
   display: block;
-  margin-bottom: 16px;
-  align-self: center;
 }
-.auth__card .logo-text {
-  margin-bottom: 16px;
+.auth__brand-name {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.5;
+}
+.auth__brand-name strong {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: -2px;
+}
+.auth__brand-name span {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.auth__links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.auth__navlink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.auth__theme {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+.theme-pill {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+}
+.theme-pill span {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.theme-pill span.is-active {
+  background: var(--primary);
+  color: var(--primary-text);
+}
+.auth__content {
+  flex: 1;
+  min-height: 824px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 140px;
+  padding: 64px 160px;
+}
+.auth__context {
+  width: 440px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
+}
+.auth__hero-logo {
+  width: 100px;
+  height: 100px;
+  border-radius: 20px;
+  background: #000;
+  overflow: hidden;
+}
+.auth__hero-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.auth__chip {
+  padding: 4px 9px;
+  border-radius: 6px;
+  background: var(--primary-soft);
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.auth__headline {
+  font-size: 43px;
+  font-weight: 600;
+  line-height: 1.13;
+  letter-spacing: -1.6px;
+}
+.auth__lead {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.auth__features {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+}
+.auth__features li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.auth__features svg {
+  color: var(--accent);
+  flex: none;
+}
+.auth__browse {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  font-weight: 600;
+}
+.auth__card {
+  width: 440px;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+.auth__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.auth__intro h1 {
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+.auth__intro p {
+  font-size: 13px;
+  line-height: 1.5;
+}
+.auth__card .form {
+  gap: 16px;
+}
+.auth__card .form--roomy {
+  gap: 18px;
+}
+.auth__card .field {
+  gap: 8px;
+}
+.auth__card .field__label {
+  font-size: 12px;
+  font-weight: 600;
+}
+.auth__card .field__hint {
+  font-size: 10px;
+}
+.auth__card .input {
+  font-size: 13px;
+}
+.auth__card .check {
+  font-size: 11px;
+}
+.auth__card .check input {
+  width: 15px;
+  height: 15px;
+}
+.auth__pw {
+  position: relative;
+}
+.auth__pw .input {
+  padding-right: 42px;
+}
+.auth__pw-toggle {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--muted);
+}
+.auth__pw-toggle:hover {
+  color: var(--text);
+}
+.auth__switch {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.auth__switch a {
+  font-weight: 600;
+}
+.auth__note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 11px;
+  color: var(--muted);
 }
 .auth__footer {
-  margin-top: 16px;
-  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 56px;
+  font-size: 11px;
+  color: var(--muted);
 }
 
 /* responsive */
 @media (max-width: 1100px) {
+  .auth__content {
+    flex-direction: column;
+    gap: 48px;
+    min-height: 0;
+    padding: 48px 24px;
+  }
+  .auth__context,
+  .auth__card {
+    width: 100%;
+    max-width: 440px;
+  }
   .grid--4 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -785,6 +1035,31 @@
 @media (max-width: 860px) {
   :root {
     --page-pad: 16px;
+  }
+  .auth__nav {
+    height: 72px;
+    padding: 0 16px;
+  }
+  .auth__links {
+    gap: 12px;
+  }
+  .auth__theme > span {
+    display: none;
+  }
+  .auth__content {
+    padding: 32px 16px;
+    gap: 32px;
+  }
+  .auth__card {
+    padding: 24px;
+  }
+  .auth__headline {
+    font-size: 36px;
+    letter-spacing: -1.2px;
+  }
+  .auth__footer {
+    flex-direction: column;
+    padding: 20px 16px;
   }
   .app {
     grid-template-columns: 1fr;
